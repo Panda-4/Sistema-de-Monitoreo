@@ -1,0 +1,108 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+body {
+  @apply font-sans text-stone-900 bg-stone-100;
+}
+
+html.theme-dark body {
+  background-color: #050505;
+  color: #f5edd1;
+}
+
+html.theme-dark .bg-white {
+  background-color: #111111 !important;
+  color: #f5edd1 !important;
+}
+
+html.theme-dark .bg-stone-50 {
+  background-color: #181818 !important;
+  color: #f5edd1 !important;
+}
+
+html.theme-dark .bg-stone-100 {
+  background-color: #0f0f0f !important;
+  color: #f5edd1 !important;
+}
+
+html.theme-dark .border-stone-200,
+html.theme-dark .border-stone-100 {
+  border-color: rgba(212, 193, 156, 0.35) !important;
+}
+
+html.theme-dark .text-stone-800,
+html.theme-dark .text-stone-700,
+html.theme-dark .text-stone-600,
+html.theme-dark .text-stone-500,
+html.theme-dark .text-stone-400,
+html.theme-dark .text-stone-300 {
+  color: #f6edd3 !important;
+}
+
+html.theme-dark .text-stone-200 {
+  color: #d8c7a6 !important;
+}
+
+html.theme-dark .bg-stone-200 {
+  background-color: #1c1c1c !important;
+}
+
+html.theme-dark [class*="bg-[#691c32]"] {
+  background-color: #a9762f !important;
+  color: #fff4d6 !important;
+}
+
+html.theme-dark [class*="bg-[#691c32]/"] {
+  background-color: rgba(169, 118, 47, 0.18) !important;
+  color: #f7ebc6 !important;
+}
+
+html.theme-dark [class*="text-[#691c32]"] {
+  color: #f3d37c !important;
+}
+
+html.theme-dark [class*="border-[#691c32]"] {
+  border-color: #d7b057 !important;
+}
+
+html.theme-dark [class*="ring-[#691c32]"] {
+  --tw-ring-color: #d7b057 !important;
+}
+
+html.theme-dark [class*="shadow-[#691c32]"] {
+  --tw-shadow-color: #a9762f !important;
+}
+
+html.theme-dark [class*="hover\:bg-[#5a182b]"]:hover {
+  background-color: #8c6033 !important;
+}
+
+html.theme-dark .shadow-sm {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.6) !important;
+}
+
+html.theme-dark ::-webkit-scrollbar-track {
+  background-color: #111;
+}
+
+html.theme-dark ::-webkit-scrollbar-thumb {
+  background-color: #444;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-stone-100;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-stone-300 rounded-full hover:bg-stone-400 transition-colors;
+}
